@@ -2155,6 +2155,7 @@ answer?</span><button class="copy-btn" type="button" aria-label="Copy code">Copy
 summarize age educyears violisaf violtaliban income
 tab1 violisaf
 tab1 violtaliban
+tab1 province
 tab2 province violtaliban</code></pre>
 </div>
 <div class="output">
@@ -2165,9 +2166,10 @@ the Taliban (<code>violtaliban</code>), 2,600 for income.</p>
 </div>
 <p><strong>Read it.</strong> The Obs column counts the <strong>valid
 answers</strong>. Nonresponse is low overall, but it is not spread
-evenly: compare the row totals of <code>tab2 province violtaliban</code>
-with <code>tab1 province</code>. Most of the missing answers about the
-Taliban come from Helmand and Uruzgan, the two most violent provinces.
+evenly: <code>tab2</code> counts only valid answers, so compare its row
+totals with <code>tab1 province</code>. Helmand has 855 respondents but
+829 answers on the Taliban, Uruzgan 387 and 363: 50 of the 54 missing
+answers come from these two provinces, the most violent in the sample.
 The people who do not answer are not a random group.</p>
 </div>
 <div id="a-question-nobody-can-safely-answer-the-list-experiment" class="section level2">
@@ -2583,15 +2585,17 @@ tab2 gunlaw sex, col</code></pre>
 </div>
 <div class="output">
 <p><strong>What you should see.</strong> In favour: men 62.99%, women
-70.88%. Of those in favour, 58.04% are women.</p>
+70.88%. In the second table the column percentages are the same
+numbers.</p>
 </div>
 <p><strong>Read it.</strong> Put the <strong>independent
 variable</strong> (sex) in the rows and use <strong>row</strong>
 percentages, then compare down a column: women are 7.9 points more in
 favour. The second table gives the same percentages with the variables
-swapped (and column percentages). “58% of those in favour are women”
-answers a different question: it also depends on how many women are in
-the sample.</p>
+swapped (and column percentages): the percentages always run within the
+categories of sex. “58% of those in favour are women” (1,368 out of
+2,357) would answer a different question: it also depends on how many
+women are in the sample.</p>
 </div>
 <div id="scatterplot-and-correlation" class="section level2">
 <h2>Scatterplot and correlation</h2>
